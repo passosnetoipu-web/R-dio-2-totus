@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Rádio Totus Tuus</string>
+    <string name="station_full_name">Rádio Academia Totus Tuus</string>
+    <string name="station_tagline">Energia que transforma</string>
+    <string name="notification_channel_name">Transmissão da Rádio</string>
+    <string name="notification_channel_desc">Controles contínuos de reprodução da Rádio Academia Totus Tuus</string>
+    <string name="cd_station_logo">Logotipo da Rádio Academia Totus Tuus</string>
+    <string name="cd_studio_banner">Fundo do estúdio de rádio preto e dourado</string>
+    <string name="cd_dj_male">Avatar do DJ Masculino</string>
+    <string name="cd_dj_female">Avatar do DJ Feminino</string>
+</resources>

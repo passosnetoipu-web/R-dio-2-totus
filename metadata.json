@@ -1,0 +1,6 @@
+{
+  "name": "Rádio Totus Tuus",
+  "description": "Estação de rádio automatizada para academia com playlists locais, fontes externas autorizadas, dois DJs virtuais em português, estúdio de gravação, grade de programação e mesa de som virtual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
